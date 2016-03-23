@@ -5,3 +5,5 @@ DESCRIPCION DEL FUNCIONAMIENTO:
 -Al seleccionar la opción de “BUSCAR HOSPEDAJE”, se abrirá una sección donde se pueden filtrar los resultados por lugar, fecha y cantidad de personas a hospedarse. Sobre la lista de publicaciones uno puede seleccionar alguna de ellas y ver los detalles, fotos y también se visualizara un botón para solicitar reserva. Al apretar este botón le llegará una notificación a la persona que ofrece su hogar.
 
 -Si se presiona  el botón “OFRECER HOSPEDAJE”, la página abrirá un formulario donde te pedirá una descripción, la cantidad máxima de personas que pueden habitar, fotos y fecha de disponibilidad.
+
+![](http://postimg.org/image/k3is8r5it/)
