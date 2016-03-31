@@ -1,8 +1,8 @@
 Nombre del grupo: Deux
 Miembros:
-- Couyet, Luis Gabriel (rkzaphz.13@hotmail.com)•(Planificador de las entrevistas)
-- Miranda, German Alberto (gerclases@gmail.com)•(Entrevistador)
-- Mazza, Mariano Ariel (mazza.mariano@hotmail.com)•(Scrum Master)
+- Couyet, Luis Gabriel (rkzaphz.13@hotmail.com)•(Scrum Master)
+- Miranda, German Alberto (gerclases@gmail.com)•(panificador de entrevista)
+- Mazza, Mariano Ariel (mazza.mariano@hotmail.com)•(entrevistador)
 
 Planificador de las entrevistas: Sera el encargado de realizar las preguntas para la siguiente entrevista.
 Entrevistador: Sera el encargado de realizar las entrevistas con las entrevistas que haya formulado el planificador.
