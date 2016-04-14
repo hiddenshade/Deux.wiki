@@ -4,4 +4,11 @@ Conclusiones primera charla: https://github.com/hiddenshade/Deux/blob/master/Doc
 
 Primer boceto: https://github.com/hiddenshade/Deux/blob/master/Primer%20boceto.jpg
 
+Minuta 8-4: https://github.com/hiddenshade/Deux/blob/master/minuta%208-4.docx?raw=true
+
+Modelo conceptual 1: https://github.com/hiddenshade/Deux/blob/master/Modelado%20conceptual%201.jpg
+
+Modelado fisico 2: https://github.com/hiddenshade/Deux/blob/master/Modelado%20fisico%202.jpg
+
+Modelo conceptual-logico 2: https://github.com/hiddenshade/Deux/blob/master/Modelo%20conceptual-logico%202.jpg
 -----------------------------------------------
