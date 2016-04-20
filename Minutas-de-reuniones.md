@@ -12,4 +12,6 @@ Modelado fisico 2: https://github.com/hiddenshade/Deux/blob/master/Modelado%20fi
 
 Modelo conceptual-logico 2: https://github.com/hiddenshade/Deux/blob/master/Modelo%20conceptual-logico%202.jpg?raw=true
 
+Modelo Físico 3: https://raw.githubusercontent.com/hiddenshade/Deux/master/Modelo%20fisico%203.jpg
+
 -----------------------------------------------
