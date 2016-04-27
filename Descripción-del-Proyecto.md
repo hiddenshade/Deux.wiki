@@ -1,8 +1,8 @@
 Nombre del grupo: Deux
 Miembros:
-- Couyet, Luis Gabriel (rkzaphz.13@hotmail.com)•(scrum master)
-- Miranda, German Alberto (gerclases@gmail.com)•(modelador conceptual)
-- Mazza, Mariano Ariel (mazza.mariano@hotmail.com)•(modelador lógico y físico)
+- Couyet, Luis Gabriel (rkzaphz.13@hotmail.com)•(modelador lógico y físico)
+- Miranda, German Alberto (gerclases@gmail.com)•(scrum master)
+- Mazza, Mariano Ariel (mazza.mariano@hotmail.com)•(modelador conceptual)
 
 Scrum Master: Sera el encargado de administrar y subir los archivos al repositorio hasta el cambio de roles.
 
