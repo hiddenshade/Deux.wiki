@@ -9,6 +9,8 @@ Entrevista número 2: https://github.com/hiddenshade/Deux/blob/master/Entrevista
 
 Entrevista número 3: https://github.com/hiddenshade/Deux/blob/master/Entrevista%20n3.doc?raw=true
 
+SRS (corregido): https://github.com/hiddenshade/Deux/blob/master/ISII%20-%20Std%20(830)%20-%20SRS%20(correccion).doc?raw=true
+
 -----------------------------------------------
 ENTREGA 2
 
