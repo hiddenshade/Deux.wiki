@@ -12,6 +12,6 @@ Entrevista número 3: https://github.com/hiddenshade/Deux/blob/master/Entrevista
 -----------------------------------------------
 ENTREGA 2
 
-Diseño de Datos: https://github.com/hiddenshade/Deux/blob/master/Dise%C3%B1o%20de%20datos.doc?raw=true
+https://github.com/hiddenshade/Deux/blob/master/Dise%C3%B1o%20de%20datos.doc?raw=true
 
 -----------------------------------------------
