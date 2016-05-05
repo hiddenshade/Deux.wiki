@@ -17,3 +17,6 @@ ENTREGA 2
 https://github.com/hiddenshade/Deux/blob/master/Dise%C3%B1o%20de%20datos.doc?raw=true
 
 -----------------------------------------------
+
+ENTREGA 3
+PGP: https://github.com/hiddenshade/Deux/blob/master/PGP%20.docx?raw=true
