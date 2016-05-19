@@ -14,7 +14,7 @@ SRS (corregido): https://github.com/hiddenshade/Deux/blob/master/ISII%20-%20Std%
 -----------------------------------------------
 ENTREGA 2
 
-https://github.com/hiddenshade/Deux/blob/master/Dise%C3%B1o%20de%20datos.doc?raw=true
+Diseño de Datos: https://github.com/hiddenshade/Deux/blob/master/Dise%C3%B1o%20de%20datos.doc?raw=true
 
 -----------------------------------------------
 
