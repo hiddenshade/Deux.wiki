@@ -19,4 +19,13 @@ Diseño de Datos: https://github.com/hiddenshade/Deux/blob/master/Dise%C3%B1o%20
 -----------------------------------------------
 
 ENTREGA 3
+
 PGP: https://github.com/hiddenshade/Deux/blob/master/PGP%20.docx?raw=true
+
+-----------------------------------------------
+
+ENTREGA 4
+
+Diseño de Interfaces: https://github.com/hiddenshade/Deux/blob/master/Disen%CC%83o%20de%20Interfaces.doc?raw=true
+
+Riesgos: https://github.com/hiddenshade/Deux/blob/master/Dise%C3%B1o%20de%20datos.doc?raw=true
